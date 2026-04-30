@@ -1,0 +1,115 @@
+
+l1{
+    font-size: large;
+}
+.main h2,.main l1,.main input{
+    color: black;
+    display: inline;
+    margin: 2%;
+    padding: 1%;
+    color: white;
+}
+.main h2{
+    color: blue;
+    font-size: xx-large;
+}
+input{
+    margin-left: 4%;
+    width: 11%;
+    height: 1px;
+}
+.main button{
+        width: 5%;
+        height: 30px;
+        background-color:blue;
+}
+
+.content h1{
+    padding: 1%;
+    margin-left:35% ;
+    color: blue;
+    height: 0%;
+}
+.content p,.content h2{
+    display:flex;
+    margin-left: 20%;
+    padding-top: 5%;
+    color: white;
+}
+.content p{
+    width: 50%;
+    height: 0%;
+}
+.content h2{
+    color: blue;
+}
+.b img{
+   margin-left: 20%;
+
+}
+.ic p,.ic h2{
+    color: white;
+    margin-left: 20%;
+    width: 5%;
+    display: flex;
+    padding: -0%;
+}
+.ic h2{
+    color: blue;
+}
+.ic1 p,.ic1 h2{
+    color: white;
+    margin-left: 20%;
+    width: 5%;
+    display: flex;
+    padding: -0%;
+}
+.ic1 h2{
+    color: blue;
+}
+.ic1,.ic2{
+    display: inline;
+    
+
+}
+.ic l1{
+    color: blue;
+    margin: 2%;
+    padding: 1%;
+    display: inline-block;
+    margin-left: 14%;
+    font-size: larger;
+    
+}
+.imp{
+    margin-left: 20%;
+    
+}
+body {
+  background: black;
+  color: white;
+  font-family: Arial;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+  
+}
+
+.box {
+  width: 140px;   
+}
+
+h3 {
+  margin-bottom: 10px;
+  color: blue;
+}
+
+.box p {
+  width: 120px;     /* change this value */
+  margin: auto;     /* center inside box */
+  font-size: 13px;
+  line-height: 1.4;
+}
